@@ -49,7 +49,7 @@ Der Code meiner Kundenprojekte liegt in privaten Repositories. Was daraus geword
 | <img src="assets/tech/sql.png" alt="SQL" height="32" width="32"> | **SQL** | Datenmodelle und Abfragen in PostgreSQL | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
 | <img src="assets/tech/php.png" alt="PHP" height="32" width="32"> | **PHP** | WordPress-Themes und eigene Plugins | [mein Lebensvorteil](https://the-freelancer-marketing.de/work/mein-lebensvorteil) |
 | <img src="assets/tech/rust.png" alt="Rust" height="32" width="32"> | **Rust** | Dienste für Datenerfassung und industrielle Protokolle | |
-| <img src="assets/tech/dart.png" alt="Dart" height="32" width="32"> | **Dart** | Apps für iOS und Android mit Flutter | |
+| <img src="assets/tech/dart.png" alt="Dart" height="32" width="32"> | **Dart** | Apps für iOS und Android mit Flutter | [Sunworker](#plattformen) |
 | <img src="assets/tech/swift.png" alt="Swift" height="32" width="32"> | **Swift** | Native iOS-Teile mobiler Apps | |
 | <img src="assets/tech/kotlin.png" alt="Kotlin" height="32" width="32"> | **Kotlin** | Native Android-Teile mobiler Apps | |
 | <img src="assets/tech/shell.png" alt="Shell" height="32" width="32"> | **Shell** | Skripte für Server und Deployment | |
@@ -58,9 +58,24 @@ Der Code meiner Kundenprojekte liegt in privaten Repositories. Was daraus geword
 
 ---
 
+## Datenbanken
+
+| | Datenbank | Wofür ich sie einsetze | Beispiel |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/postgresql.png" alt="PostgreSQL" height="32" width="32"> | **PostgreSQL** | Geschäftsdaten, Nutzer und Rechte | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/timescale.png" alt="TimescaleDB" height="32" width="32"> | **TimescaleDB** | Messwerte und Zeitreihen | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/supabase.png" alt="Supabase" height="32" width="32"> | **Supabase** | Datenbank mit Anmeldung und Dateispeicher | [Inferorum Gemmae](https://the-freelancer-marketing.de/work/inferorum-gemmae) |
+| <img src="assets/tech/redis.png" alt="Redis" height="32" width="32"> | **Redis** | Zwischenspeicher und Hintergrundaufgaben | [Taskilo](#plattformen) |
+| <img src="assets/tech/qdrant.png" alt="Qdrant" height="32" width="32"> | **Qdrant** | Vektorsuche für KI-Assistenten | [Taskilo](#plattformen) |
+| <img src="assets/tech/mysql.png" alt="MySQL" height="32" width="32"> | **MySQL / MariaDB** | WordPress-Websites | [mein Lebensvorteil](https://the-freelancer-marketing.de/work/mein-lebensvorteil) |
+| <img src="assets/tech/sqlite.png" alt="SQLite" height="32" width="32"> | **SQLite** | Lokaler Speicher auf Geräten | |
+
+---
+
 ## Inhalt
 
 - [Programmiersprachen](#programmiersprachen)
+- [Datenbanken](#datenbanken)
 - [Schnellstart](#schnellstart)
 - [Projekte](#projekte)
 - [Was Kunden sagen](#was-kunden-sagen)
@@ -115,6 +130,13 @@ Eine Auswahl aus 21 Projekten, ein Teil davon steht unter NDA.
 | [ST-Sicherheitsdienst](https://the-freelancer-marketing.de/work/st-sicherheitsdienst) | Website für einen familiengeführten Sicherheitsdienst |
 | [Seebad Lungern](https://the-freelancer-marketing.de/work/seebad-lungern) | WordPress-Theme mit selbst entwickeltem Ticket- und Newsletter-Plugin |
 | [Ahee-Ahoo](https://the-freelancer-marketing.de/work/ahee-ahoo) | Italienische Website für eine Live-Chat-Plattform für Fußballfans |
+
+### Plattformen
+
+| Projekt | Was ich baue |
+| --- | --- |
+| Taskilo | Business-Plattform mit Service-Marktplatz, CRM, E-Mail, Rechnungen und KI-Assistent auf eigenem Server (Next.js, FastAPI, Supabase, Redis, Qdrant) |
+| Sunworker | Plattform zum Buchen von Gastronomie-Fachkräften, mit Website und mobilen Apps, in Entwicklung (Next.js, FastAPI, Flutter, React Native) |
 
 **Weitere Projekte für ein Ingenieurbüro für Windenergie**
 
@@ -174,7 +196,7 @@ Die Balken sind meine eigene Einschätzung, kein Test.
 | <img src="assets/tech/expo.png" alt="Expo" height="32" width="32"> | [Expo](https://expo.dev/) | Mobile Apps | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
 | <img src="assets/tech/threejs.png" alt="three.js" height="32" width="32"> | [three.js](https://threejs.org/) | 3D im Browser | [Thomas Wilmes](https://the-freelancer-marketing.de/work/thomas-wilmes), [Inferorum Gemmae](https://the-freelancer-marketing.de/work/inferorum-gemmae) |
 
-### Backend & Daten
+### Backend
 
 | | Name | Kategorie | Selbsteinschätzung |
 | :---: | --- | --- | --- |
@@ -182,7 +204,6 @@ Die Balken sind meine eigene Einschätzung, kein Test.
 | <img src="assets/tech/fastapi.png" alt="FastAPI" height="32" width="32"> | [FastAPI](https://fastapi.tiangolo.com/) | API-Framework | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85%` |
 | <img src="assets/tech/nodejs.png" alt="Node.js" height="32" width="32"> | [Node.js](https://nodejs.org/) | Laufzeit | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80%` |
 | <img src="assets/tech/bun.png" alt="Bun" height="32" width="32"> | [Bun](https://bun.sh/) | Laufzeit | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80%` |
-| <img src="assets/tech/postgresql.png" alt="PostgreSQL" height="32" width="32"> | [PostgreSQL](https://www.postgresql.org/) | Datenbank | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░ 75%` |
 
 ### Betrieb
 
