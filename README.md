@@ -72,10 +72,26 @@ Der Code meiner Kundenprojekte liegt in privaten Repositories. Was daraus geword
 
 ---
 
+## Cloud & Schnittstellen
+
+| | Dienst | Wofür ich ihn einsetze | Beispiel |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/whatsapp.png" alt="WhatsApp" height="32" width="32"> | **WhatsApp Cloud API** | Nachrichten direkt aus der eigenen Software | [myNextDays](https://the-freelancer-marketing.de/work/mynextdays-app) |
+| <img src="assets/tech/meta.png" alt="Meta" height="32" width="32"> | **Meta for Developers** | Conversions API für Werbemessung | [Eigene Website](https://the-freelancer-marketing.de) |
+| <img src="assets/tech/googlecloud.png" alt="Google Cloud" height="32" width="32"> | **Google Cloud** | KI-Modelle über Vertex AI, Google-Schnittstellen | [Sunworker](#plattformen) |
+| <img src="assets/tech/android.png" alt="Android" height="32" width="32"> | **Google Developer (Android)** | Apps für Android | [myNextDays](https://the-freelancer-marketing.de/work/mynextdays-app) |
+| <img src="assets/tech/firebase.png" alt="Firebase" height="32" width="32"> | **Firebase** | Push-Nachrichten für Apps | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/aws.png" alt="AWS" height="32" width="32"> | **AWS** | API Gateway und Echtzeit-Ereignisse | [Taskilo](#plattformen) |
+| <img src="assets/tech/microsoft.png" alt="Microsoft" height="32" width="32"> | **Microsoft 365** | E-Mail und Office-Dienste für Unternehmen | |
+| <img src="assets/tech/microsoft.png" alt="Microsoft" height="32" width="32"> | **Microsoft Entra** | Anmeldung und Benutzerverwaltung | |
+
+---
+
 ## Inhalt
 
 - [Programmiersprachen](#programmiersprachen)
 - [Datenbanken](#datenbanken)
+- [Cloud & Schnittstellen](#cloud--schnittstellen)
 - [Schnellstart](#schnellstart)
 - [Projekte](#projekte)
 - [Was Kunden sagen](#was-kunden-sagen)
