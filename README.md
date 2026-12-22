@@ -116,6 +116,15 @@ Eine Auswahl aus 21 Projekten, ein Teil davon steht unter NDA.
 | [Seebad Lungern](https://the-freelancer-marketing.de/work/seebad-lungern) | WordPress-Theme mit selbst entwickeltem Ticket- und Newsletter-Plugin |
 | [Ahee-Ahoo](https://the-freelancer-marketing.de/work/ahee-ahoo) | Italienische Website für eine Live-Chat-Plattform für Fußballfans |
 
+**Weitere Projekte für ein Ingenieurbüro für Windenergie**
+
+| Projekt | Was ich gebaut habe |
+| --- | --- |
+| Leitzentrale | Web-Anwendung für den Betrieb von Windenergieanlagen, im Testbetrieb (React, TypeScript, FastAPI, PostgreSQL) |
+| Hardware | Gateway, das Anlagendaten vor Ort ausliest (Rust, Python) |
+| Shop | Online-Shop mit eigener Verwaltung (React, TypeScript, FastAPI) |
+| Service | Geschützter Kundenbereich mit eigener Anmeldung (Python, nginx) |
+
 ---
 
 ## Was Kunden sagen
