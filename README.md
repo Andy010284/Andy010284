@@ -193,7 +193,17 @@ Die Balken sind meine eigene Einschätzung, kein Test.
 | E-Mail | [info@the-freelancer-marketing.de](mailto:info@the-freelancer-marketing.de) |
 | Alle Projekte | [the-freelancer-marketing.de/work](https://the-freelancer-marketing.de/work) |
 | Kosten schätzen | [Website-Kosten-Rechner](https://the-freelancer-marketing.de/website-kosten-rechner) |
-| Netzwerk | [LinkedIn](https://www.linkedin.com/in/andy-staudinger/) |
+
+**Social Media**
+
+| Netzwerk | Andy Staudinger | The Freelancer Marketing |
+| --- | --- | --- |
+| LinkedIn | [andy-staudinger](https://www.linkedin.com/in/andy-staudinger/) | [Unternehmensseite](https://www.linkedin.com/company/the-freelancer-marketing-ltd/) |
+| Instagram | [@andystaudinger](https://www.instagram.com/andystaudinger/) | [@thefreelancermarketing](https://www.instagram.com/thefreelancermarketing/) |
+| Threads | [@andystaudinger](https://www.threads.com/@andystaudinger) | |
+| Facebook | | [thefreelancermarketing](https://www.facebook.com/thefreelancermarketing/) |
+| Behance | [andystaudinger1](https://www.behance.net/andystaudinger1) | |
+| X | [@AndyStaudinger1](https://x.com/AndyStaudinger1) | |
 
 Diese drei Angaben helfen mir für eine erste Einschätzung: was Sie vorhaben, bis wann es fertig sein soll und welche Systeme schon im Einsatz sind.
 
