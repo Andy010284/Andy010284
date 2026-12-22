@@ -16,6 +16,10 @@
 
 ### Sie arbeiten direkt mit mir, vom ersten Gespräch bis zur Wartung.
 
+<p>
+  <a href="#programmiersprachen"><img src="assets/tech/typescript.png" alt="TypeScript" height="32" width="32"> <img src="assets/tech/javascript.png" alt="JavaScript" height="32" width="32"> <img src="assets/tech/python.png" alt="Python" height="32" width="32"> <img src="assets/tech/sql.png" alt="SQL" height="32" width="32"> <img src="assets/tech/php.png" alt="PHP" height="32" width="32"> <img src="assets/tech/html5.png" alt="HTML" height="32" width="32"> <img src="assets/tech/css3.png" alt="CSS" height="32" width="32"></a>
+</p>
+
 ### Kurz zusammengefasst
 
 Ich bin Gründer von [The Freelancer Marketing](https://the-freelancer-marketing.de) und arbeite für Unternehmen in Deutschland, Österreich und der Schweiz. Zu den Auftraggebern gehören ein Schweizer Strandbad, ein Ingenieurbüro für Windenergie, ein Assistenzdienst und ein Sicherheitsdienst.
@@ -35,8 +39,23 @@ Der Code meiner Kundenprojekte liegt in privaten Repositories. Was daraus geword
 
 ---
 
+## Programmiersprachen
+
+| | Sprache | Wofür ich sie einsetze | Beispiel |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/typescript.png" alt="TypeScript" height="32" width="32"> | **TypeScript** | Websites, Web-Apps und mobile Apps | [myNextDays](https://the-freelancer-marketing.de/work/mynextdays-app) |
+| <img src="assets/tech/javascript.png" alt="JavaScript" height="32" width="32"> | **JavaScript** | Animationen, Interaktion, Build-Skripte | [Eigene Website](https://the-freelancer-marketing.de) |
+| <img src="assets/tech/python.png" alt="Python" height="32" width="32"> | **Python** | Schnittstellen mit FastAPI, Automatisierung | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/sql.png" alt="SQL" height="32" width="32"> | **SQL** | Datenmodelle und Abfragen in PostgreSQL | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/php.png" alt="PHP" height="32" width="32"> | **PHP** | WordPress-Themes und eigene Plugins | [Seebad Lungern](https://the-freelancer-marketing.de/work/seebad-lungern) |
+| <img src="assets/tech/html5.png" alt="HTML" height="32" width="32"> | **HTML** | Seitenstruktur und strukturierte Daten | [Eigene Website](https://the-freelancer-marketing.de) |
+| <img src="assets/tech/css3.png" alt="CSS" height="32" width="32"> | **CSS** | Layout, Responsive Design, Animation | [Eigene Website](https://the-freelancer-marketing.de) |
+
+---
+
 ## Inhalt
 
+- [Programmiersprachen](#programmiersprachen)
 - [Schnellstart](#schnellstart)
 - [Projekte](#projekte)
 - [Was Kunden sagen](#was-kunden-sagen)
@@ -123,16 +142,6 @@ Andy Staudinger
 ## Werkzeuge
 
 Die Balken sind meine eigene Einschätzung, kein Test.
-
-### Sprachen
-
-| | Name | Kategorie | Selbsteinschätzung |
-| :---: | --- | --- | --- |
-| <img src="assets/tech/typescript.png" alt="TypeScript" height="32" width="32"> | [TypeScript](https://www.typescriptlang.org/) | Sprache | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 90%` |
-| <img src="assets/tech/javascript.png" alt="JavaScript" height="32" width="32"> | [JavaScript](https://developer.mozilla.org/de/docs/Web/JavaScript) | Sprache | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85%` |
-| <img src="assets/tech/python.png" alt="Python" height="32" width="32"> | [Python](https://www.python.org/) | Sprache | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░ 75%` |
-| <img src="assets/tech/html5.png" alt="HTML" height="32" width="32"> | [HTML](https://developer.mozilla.org/de/docs/Web/HTML) | Auszeichnung | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95%` |
-| <img src="assets/tech/css3.png" alt="CSS" height="32" width="32"> | [CSS](https://developer.mozilla.org/de/docs/Web/CSS) | Gestaltung | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95%` |
 
 ### Oberfläche
 
