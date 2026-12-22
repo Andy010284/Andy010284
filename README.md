@@ -80,7 +80,7 @@ Der Code meiner Kundenprojekte liegt in privaten Repositories. Was daraus geword
 | <img src="assets/tech/meta.png" alt="Meta" height="32" width="32"> | **Meta for Developers** | Conversions API für Werbemessung | [Eigene Website](https://the-freelancer-marketing.de) |
 | <img src="assets/tech/googlecloud.png" alt="Google Cloud" height="32" width="32"> | **Google Cloud** | KI-Modelle über Vertex AI, Google-Schnittstellen | [Sunworker](#plattformen) |
 | <img src="assets/tech/android.png" alt="Android" height="32" width="32"> | **Google Developer (Android)** | Apps für Android | [myNextDays](https://the-freelancer-marketing.de/work/mynextdays-app) |
-| <img src="assets/tech/firebase.png" alt="Firebase" height="32" width="32"> | **Firebase** | Push-Nachrichten für Apps | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/firebase.png" alt="Firebase" height="32" width="32"> | **Firebase** | Push-Nachrichten für Apps | [Sunworker](#plattformen) |
 | <img src="assets/tech/aws.png" alt="AWS" height="32" width="32"> | **AWS** | API Gateway und Echtzeit-Ereignisse | [Taskilo](#plattformen) |
 | <img src="assets/tech/microsoft.png" alt="Microsoft" height="32" width="32"> | **Microsoft 365** | E-Mail und Office-Dienste für Unternehmen | |
 | <img src="assets/tech/microsoft.png" alt="Microsoft" height="32" width="32"> | **Microsoft Entra** | Anmeldung und Benutzerverwaltung | |
@@ -167,13 +167,34 @@ Eine Auswahl aus 21 Projekten, ein Teil davon steht unter NDA.
 
 ## Was Kunden sagen
 
+| Google-Unternehmensprofil | Bewertung | Rezensionen |
+| --- | :---: | :---: |
+| [The Freelancer Marketing](https://www.google.com/maps?cid=14043511044298117374) | ★ 5,0 | 5 |
+| [The Freelancer Marketing Ltd.](https://www.google.com/maps?cid=5296300327341713538) | ★ 5,0 | 2 |
+
+Stand: 22. Dezember 2026
+
 > „Als Unternehmer kann ich nur Gutes berichten. Es wurde immer professionell gearbeitet und alle Schritte dokumentiert. Auf Verbesserungen oder Schwachstellen wurde eigenständig hingewiesen. Wir arbeiten weiterhin mit ihnen zusammen und sind sehr zufrieden.“
 >
 > Thomas Kühling, Geschäftsführer der Windhunde GmbH ([Google-Rezension](https://www.google.com/maps?cid=5296300327341713538))
 
-> „absolut perfekte Arbeit, die da geleistet wurde. Wir mussten praktisch nichts dazu beisteuern und nach kurzer Zeit hatten wir eine neue, sehr ansprechende und inhaltlich überzeugende Webseite mit vielen Zusatzfunktionen, welche uns den Alltag ganz sicher erleichtern werden.“
+> „Die Zusammenarbeit mit Andy ist äußerst angenehm und professionell. Er arbeitet sehr präzise, zuverlässig und lösungsorientiert und bringt eigene Ideen sowie wertvolle technische Empfehlungen ein. Besonders schätze ich seine offene Kommunikation, sein Engagement und seinen hohen Qualitätsanspruch. Man merkt, dass ihm der Erfolg des Projekts wirklich am Herzen liegt.
+>
+> Eine klare Empfehlung – ich freue mich auf die weitere Zusammenarbeit!“
+>
+> Ignazio Zino Arcadipane ([Google-Rezension](https://www.google.com/maps?cid=5296300327341713538))
+
+> „absolut perfekte Arbeit, die da geleistet wurde. Wir mussten praktisch nichts dazu beisteuern und nach kurzer Zeit hatten wir eine neue, sehr ansprechende und inhaltlich überzeugende Webseite mit vielen Zusatzfunktionen, welche uns den Alltag ganz sicher erleichtern werden. Vielen Dank für diese professinelle und rasche Umsetzung.“
 >
 > Jürg Bürkli ([Google-Rezension](https://www.google.com/maps?cid=14043511044298117374))
+
+> „Top Arbeit! Wir vom ST-Sicherheitsdienst haben unsere neue Homepage erstellen lassen und sind begeistert. Andy Staudinger ist für uns der beste Webdesigner und Web Ersteller überhaupt. Er und das Team von The Freelancer Marketing überzeugen durch modernes Webdesign, erstklassiges Marketing und starke SEO. Die Zusammenarbeit war hochprofessionell, schnell und zuverlässig. Absolute Empfehlung! 10 ⭐️ von uns!!!!“
+>
+> ST Sicherheitsdienst ([Google-Rezension](https://www.google.com/maps?cid=14043511044298117374))
+
+> „Wir haben unsere Firmenwebsite (WordPress) erneuern lassen und direkt ein Mitarbeiter Dashboard integrieren lassen. Wir sind total begeistert, die Kommunikation war sehr professionell.“
+>
+> Elisabeth S. ([Google-Rezension](https://www.google.com/maps?cid=14043511044298117374))
 
 ---
 
