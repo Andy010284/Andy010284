@@ -1,32 +1,197 @@
-# Andy Staudinger
+![Blaupause in vier Ebenen: Server, Datenbank, Schnittstelle und Oberfläche, beschriftet mit den Werkzeugen, mit denen Andy Staudinger arbeitet](assets/banner.webp)
 
-**Webdesigner & Full-Stack-Entwickler** · Gründer von [The Freelancer Marketing](https://the-freelancer-marketing.de)
+# Andy Staudinger · Webdesigner & Full-Stack-Entwickler
 
-Ich baue Websites, Web-Apps und mobile Apps für Unternehmen in Deutschland, Österreich und der Schweiz. Von der Datenbank über die Schnittstelle bis zur Oberfläche kommt alles aus einer Hand, auf Wunsch mit Serverbetrieb und Wartung.
+[![Gegründet 2020](https://img.shields.io/badge/gegr%C3%BCndet-2020-114A93)](https://the-freelancer-marketing.de/about)
+[![21 Projekte](https://img.shields.io/badge/Projekte-21-114A93)](https://the-freelancer-marketing.de/work)
+[![Google-Bewertung 5,0 von 5](https://img.shields.io/badge/Google-5%2C0%20von%205-114A93)](https://www.google.com/maps?cid=14043511044298117374)
+[![Standort Paphos, Zypern](https://img.shields.io/badge/Standort-Paphos%2C%20Zypern-111110)](https://the-freelancer-marketing.de/impressum)
+[![Sprachen Deutsch und Englisch](https://img.shields.io/badge/Sprachen-Deutsch%2C%20Englisch-111110)](#kontakt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-andy--staudinger-0A66C2)](https://www.linkedin.com/in/andy-staudinger/)
 
-Der Code meiner Kundenprojekte liegt in privaten Repositories. Was dabei entstanden ist, zeigen die Fallstudien.
+### Ich gestalte Websites und Apps und baue auch alles, was dahinter läuft: Schnittstelle, Datenbank und Server.
 
-## Ausgewählte Projekte
+### Sie arbeiten direkt mit mir, vom ersten Gespräch bis zur Wartung.
+
+### Kurz zusammengefasst
+
+Ich bin Gründer von [The Freelancer Marketing](https://the-freelancer-marketing.de) und arbeite für Unternehmen in Deutschland, Österreich und der Schweiz. Zu den Auftraggebern gehören ein Schweizer Strandbad, ein Ingenieurbüro für Windenergie, ein Assistenzdienst und ein Sicherheitsdienst.
+
+Der Code meiner Kundenprojekte liegt in privaten Repositories. Was daraus geworden ist, zeigen die verlinkten Fallstudien.
+
+| **Bereich** | **Was ich übernehme** | **Beispiel** |
+| --- | --- | --- |
+| [Webdesign](https://the-freelancer-marketing.de/services/webdesign) | Konzept, Gestaltung in Figma, Umsetzung | [ST-Sicherheitsdienst](https://the-freelancer-marketing.de/work/st-sicherheitsdienst) |
+| [Web-Apps](https://the-freelancer-marketing.de/services/web-applikationen) | Kundenportale, Dashboards, Buchungssysteme | [Creditvia](https://the-freelancer-marketing.de/work/creditvia) |
+| [Mobile Apps](https://the-freelancer-marketing.de/services/mobile-apps) | iOS und Android aus einer Codebasis | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| [Backend & API](https://the-freelancer-marketing.de/services/backend-api-entwicklung) | Schnittstellen, Datenbanken, Anmeldung | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| WordPress | Eigene Themes und Plugins | [Seebad Lungern](https://the-freelancer-marketing.de/work/seebad-lungern) |
+| 3D im Browser | WebGL-Szenen, Modelle, Übergänge | [Inferorum Gemmae](https://the-freelancer-marketing.de/work/inferorum-gemmae) |
+| Server & E-Mail | Einrichtung, Betrieb, eigener Mailserver | [Thomas Wilmes](https://the-freelancer-marketing.de/work/thomas-wilmes) |
+| [KI & Automatisierung](https://the-freelancer-marketing.de/services/ki-automatisierung) | Chatbots und automatisierte Abläufe | [Leistungsseite](https://the-freelancer-marketing.de/services/ki-automatisierung) |
+
+---
+
+## Inhalt
+
+- [Schnellstart](#schnellstart)
+- [Projekte](#projekte)
+- [Was Kunden sagen](#was-kunden-sagen)
+- [Werdegang](#werdegang)
+- [Werkzeuge](#werkzeuge)
+- [Kontakt](#kontakt)
+
+---
+
+## Schnellstart
+
+```typescript
+const projekt = await andy.erstgespraech({
+  ziel: "Was soll die Website oder App für Sie erledigen?",
+  nutzer: "Wer arbeitet täglich damit?",
+  budget: "Welcher Rahmen ist realistisch?",
+});
+
+const entwurf = await andy.gestalten(projekt);
+const ergebnis = await andy.bauen(entwurf, {
+  oberflaeche: ["React", "Next.js", "React Native"],
+  backend: ["FastAPI", "PostgreSQL"],
+  betrieb: "Server in Deutschland",
+});
+
+await andy.warten(ergebnis);
+```
+
+**Installation:** [Erstgespräch anfragen](https://the-freelancer-marketing.de/contact), kostenlos und unverbindlich.
+
+---
+
+## Projekte
+
+Eine Auswahl aus 21 Projekten, ein Teil davon steht unter NDA.
+
+| | | |
+| :---: | :---: | :---: |
+| <a href="https://the-freelancer-marketing.de/work/windhunde-app"><img src="assets/projekte/windhunde.png" alt="Windhunde" width="220"></a> | <a href="https://the-freelancer-marketing.de/work/thomas-wilmes"><img src="assets/projekte/thomas-wilmes.png" alt="Thomas Wilmes Ingenieurbüro" width="220"></a> | <a href="https://the-freelancer-marketing.de/work/mynextdays-app"><img src="assets/projekte/mynextdays.png" alt="myNextDays" width="220"></a> |
+| <a href="https://the-freelancer-marketing.de/work/mein-lebensvorteil"><img src="assets/projekte/mein-lebensvorteil.png" alt="mein Lebensvorteil" width="220"></a> | <a href="https://the-freelancer-marketing.de/work/inferorum-gemmae"><img src="assets/projekte/inferorum-gemmae.png" alt="Inferorum Gemmae" width="220"></a> | <a href="https://the-freelancer-marketing.de/work/creditvia"><img src="assets/projekte/creditvia.png" alt="Creditvia" width="220"></a> |
+| <a href="https://the-freelancer-marketing.de/work/st-sicherheitsdienst"><img src="assets/projekte/st-sicherheitsdienst.png" alt="ST-Sicherheitsdienst" width="220"></a> | <a href="https://the-freelancer-marketing.de/work/seebad-lungern"><img src="assets/projekte/seebad-lungern.png" alt="Seebad Lungern" width="220"></a> | <a href="https://the-freelancer-marketing.de/work/ahee-ahoo"><img src="assets/projekte/ahee-ahoo.png" alt="Ahee-Ahoo" width="220"></a> |
 
 | Projekt | Was ich gebaut habe |
 | --- | --- |
-| [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) | Monitoring-App für Windparks mit Live-Werten, Alarmen und Fernsteuerung (React Native, Expo, FastAPI, PostgreSQL) |
-| [Thomas Wilmes](https://the-freelancer-marketing.de/work/thomas-wilmes) | Website für ein Ingenieurbüro mit 3D-Modellen und Schaltschrank-Planer, dazu ein eigener Mailserver (React, three.js, Mailcow) |
+| [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) | App für Windparks mit Live-Werten, Alarmen und abgesicherter Fernsteuerung (React Native, Expo, FastAPI, PostgreSQL) |
+| [Thomas Wilmes](https://the-freelancer-marketing.de/work/thomas-wilmes) | Website mit 3D-Modellen und Schaltschrank-Planer, dazu ein eigener Mailserver (React, three.js, Mailcow) |
 | [myNextDays](https://the-freelancer-marketing.de/work/mynextdays-app) | App zur Verwaltung von Ferienwohnungen und Hotels (React Native) |
+| [myNextDays Website](https://the-freelancer-marketing.de/work/mynextdays-website) | Website in 24 EU-Sprachen mit Hilfe-Center und API-Portal (Next.js) |
+| [mein Lebensvorteil](https://the-freelancer-marketing.de/work/mein-lebensvorteil) | Website für einen Assistenzdienst mit Anspruchs-Check in 30 Sekunden und Terminbuchung (WordPress, eigenes Elementor-Plugin) |
+| [Inferorum Gemmae](https://the-freelancer-marketing.de/work/inferorum-gemmae) | Website zur Buchsaga mit WebGL-Übergängen und eigenem CMS (three.js, Supabase) |
+| [Creditvia](https://the-freelancer-marketing.de/work/creditvia) | Website und DSGVO-konformer Buchungs-Workspace für eine Finanzierungsberatung |
+| [ST-Sicherheitsdienst](https://the-freelancer-marketing.de/work/st-sicherheitsdienst) | Website für einen familiengeführten Sicherheitsdienst |
 | [Seebad Lungern](https://the-freelancer-marketing.de/work/seebad-lungern) | WordPress-Theme mit selbst entwickeltem Ticket- und Newsletter-Plugin |
-| [Inferorum Gemmae](https://the-freelancer-marketing.de/work/inferorum-gemmae) | Autoren-Website mit WebGL-Übergängen und eigenem CMS (three.js, Supabase) |
+| [Ahee-Ahoo](https://the-freelancer-marketing.de/work/ahee-ahoo) | Italienische Website für eine Live-Chat-Plattform für Fußballfans |
 
-[Alle Projekte ansehen](https://the-freelancer-marketing.de/work)
+---
 
-## Womit ich arbeite
+## Was Kunden sagen
 
-- **Web:** TypeScript, React, Next.js, Tailwind CSS, WordPress
-- **Mobile:** React Native, Expo
-- **Backend:** Python, FastAPI, PostgreSQL, Supabase
-- **Betrieb:** Docker, nginx, Hetzner
+> „Als Unternehmer kann ich nur Gutes berichten. Es wurde immer professionell gearbeitet und alle Schritte dokumentiert. Auf Verbesserungen oder Schwachstellen wurde eigenständig hingewiesen. Wir arbeiten weiterhin mit ihnen zusammen und sind sehr zufrieden.“
+>
+> Thomas Kühling, Geschäftsführer der Windhunde GmbH ([Google-Rezension](https://www.google.com/maps?cid=5296300327341713538))
+
+> „absolut perfekte Arbeit, die da geleistet wurde. Wir mussten praktisch nichts dazu beisteuern und nach kurzer Zeit hatten wir eine neue, sehr ansprechende und inhaltlich überzeugende Webseite mit vielen Zusatzfunktionen, welche uns den Alltag ganz sicher erleichtern werden.“
+>
+> Jürg Bürkli ([Google-Rezension](https://www.google.com/maps?cid=14043511044298117374))
+
+---
+
+## Werdegang
+
+```text
+Andy Staudinger
+│
+├── 2019  Erste Freelance-Projekte für lokale Kunden
+├── 2020  Gründung von The Freelancer Marketing
+├── 2022  Erste internationale Kunden, Schwerpunkt Next.js und React
+├── 2024  KI-Lösungen und Automatisierung kommen dazu
+└── heute 21 umgesetzte Projekte, ein Teil davon unter NDA
+```
+
+---
+
+## Werkzeuge
+
+Die Balken sind meine eigene Einschätzung, kein Test.
+
+### Sprachen
+
+| | Name | Kategorie | Selbsteinschätzung |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/typescript.png" alt="TypeScript" height="32" width="32"> | [TypeScript](https://www.typescriptlang.org/) | Sprache | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 90%` |
+| <img src="assets/tech/javascript.png" alt="JavaScript" height="32" width="32"> | [JavaScript](https://developer.mozilla.org/de/docs/Web/JavaScript) | Sprache | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85%` |
+| <img src="assets/tech/python.png" alt="Python" height="32" width="32"> | [Python](https://www.python.org/) | Sprache | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░ 75%` |
+| <img src="assets/tech/html5.png" alt="HTML" height="32" width="32"> | [HTML](https://developer.mozilla.org/de/docs/Web/HTML) | Auszeichnung | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95%` |
+| <img src="assets/tech/css3.png" alt="CSS" height="32" width="32"> | [CSS](https://developer.mozilla.org/de/docs/Web/CSS) | Gestaltung | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95%` |
+
+### Oberfläche
+
+| | Name | Kategorie | Selbsteinschätzung |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/nextjs.png" alt="Next.js" height="32" width="32"> | [Next.js](https://nextjs.org/) | Framework | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95%` |
+| <img src="assets/tech/react.png" alt="React" height="32" width="32"> | [React](https://react.dev/) | Bibliothek | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85%` |
+| <img src="assets/tech/tailwindcss.png" alt="Tailwind CSS" height="32" width="32"> | [Tailwind CSS](https://tailwindcss.com/) | Gestaltung | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 90%` |
+| <img src="assets/tech/wordpress.png" alt="WordPress" height="32" width="32"> | [WordPress](https://wordpress.org/) | CMS | `▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░ 60%` |
+
+### Mobil & 3D
+
+| | Name | Kategorie | Im Einsatz bei |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/react.png" alt="React Native" height="32" width="32"> | [React Native](https://reactnative.dev/) | Mobile Apps | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app), [myNextDays](https://the-freelancer-marketing.de/work/mynextdays-app) |
+| <img src="assets/tech/expo.png" alt="Expo" height="32" width="32"> | [Expo](https://expo.dev/) | Mobile Apps | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/threejs.png" alt="three.js" height="32" width="32"> | [three.js](https://threejs.org/) | 3D im Browser | [Thomas Wilmes](https://the-freelancer-marketing.de/work/thomas-wilmes), [Inferorum Gemmae](https://the-freelancer-marketing.de/work/inferorum-gemmae) |
+
+### Backend & Daten
+
+| | Name | Kategorie | Selbsteinschätzung |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/supabase.png" alt="Supabase" height="32" width="32"> | [Supabase](https://supabase.com/) | Backend-Plattform | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95%` |
+| <img src="assets/tech/fastapi.png" alt="FastAPI" height="32" width="32"> | [FastAPI](https://fastapi.tiangolo.com/) | API-Framework | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85%` |
+| <img src="assets/tech/nodejs.png" alt="Node.js" height="32" width="32"> | [Node.js](https://nodejs.org/) | Laufzeit | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80%` |
+| <img src="assets/tech/bun.png" alt="Bun" height="32" width="32"> | [Bun](https://bun.sh/) | Laufzeit | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80%` |
+| <img src="assets/tech/postgresql.png" alt="PostgreSQL" height="32" width="32"> | [PostgreSQL](https://www.postgresql.org/) | Datenbank | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░ 75%` |
+
+### Betrieb
+
+| | Name | Kategorie | Selbsteinschätzung |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/git.png" alt="Git" height="32" width="32"> | [Git](https://git-scm.com/) | Versionierung | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80%` |
+| <img src="assets/tech/githubactions.png" alt="GitHub Actions" height="32" width="32"> | [GitHub Actions](https://github.com/features/actions) | CI/CD | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░ 75%` |
+| <img src="assets/tech/docker.png" alt="Docker" height="32" width="32"> | [Docker](https://www.docker.com/) | Container | `▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░ 65%` |
+| <img src="assets/tech/linux.png" alt="Linux" height="32" width="32"> | [Linux](https://www.kernel.org/) | Betriebssystem | `▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░ 65%` |
+
+| | Name | Kategorie | Im Einsatz bei |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/nginx.png" alt="nginx" height="32" width="32"> | [nginx](https://nginx.org/) | Webserver | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/hetzner.png" alt="Hetzner" height="32" width="32"> | [Hetzner](https://www.hetzner.com/) | Hosting in Deutschland | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+
+### Gestaltung
+
+| | Name | Kategorie | Selbsteinschätzung |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/figma.png" alt="Figma" height="32" width="32"> | [Figma](https://www.figma.com/) | Webdesign | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 90%` |
+| <img src="assets/tech/photoshop.png" alt="Photoshop" height="32" width="32"> | [Photoshop](https://www.adobe.com/de/products/photoshop.html) | Bildbearbeitung | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85%` |
+| <img src="assets/tech/illustrator.png" alt="Illustrator" height="32" width="32"> | [Illustrator](https://www.adobe.com/de/products/illustrator.html) | Vektorgrafik | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░ 70%` |
+
+---
 
 ## Kontakt
 
-[Website](https://the-freelancer-marketing.de) · [Projekt anfragen](https://the-freelancer-marketing.de/contact) · [LinkedIn](https://www.linkedin.com/in/andy-staudinger/) · [info@the-freelancer-marketing.de](mailto:info@the-freelancer-marketing.de)
+| | |
+| --- | --- |
+| Projekt anfragen | [Kontaktformular](https://the-freelancer-marketing.de/contact) |
+| E-Mail | [info@the-freelancer-marketing.de](mailto:info@the-freelancer-marketing.de) |
+| Alle Projekte | [the-freelancer-marketing.de/work](https://the-freelancer-marketing.de/work) |
+| Kosten schätzen | [Website-Kosten-Rechner](https://the-freelancer-marketing.de/website-kosten-rechner) |
+| Netzwerk | [LinkedIn](https://www.linkedin.com/in/andy-staudinger/) |
 
-<sub>In English: I'm a web designer and full-stack developer building websites, web apps and mobile apps for clients in Germany, Austria and Switzerland. Happy to work in English.</sub>
+Diese drei Angaben helfen mir für eine erste Einschätzung: was Sie vorhaben, bis wann es fertig sein soll und welche Systeme schon im Einsatz sind.
+
+**In English:** I design and build websites, web apps and mobile apps, including the API, database and server behind them. Based in Paphos, Cyprus. I'm happy to work in English.
