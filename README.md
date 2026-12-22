@@ -167,12 +167,7 @@ Eine Auswahl aus 21 Projekten, ein Teil davon steht unter NDA.
 
 ## Was Kunden sagen
 
-| Google-Unternehmensprofil | Bewertung | Rezensionen |
-| --- | :---: | :---: |
-| [The Freelancer Marketing](https://www.google.com/maps?cid=14043511044298117374) | ★ 5,0 | 5 |
-| [The Freelancer Marketing Ltd.](https://www.google.com/maps?cid=5296300327341713538) | ★ 5,0 | 2 |
-
-Stand: 22. Dezember 2026
+**★ 5,0 aus 7 Google-Rezensionen** (Stand: 22. Dezember 2026)
 
 > „Als Unternehmer kann ich nur Gutes berichten. Es wurde immer professionell gearbeitet und alle Schritte dokumentiert. Auf Verbesserungen oder Schwachstellen wurde eigenständig hingewiesen. Wir arbeiten weiterhin mit ihnen zusammen und sind sehr zufrieden.“
 >
