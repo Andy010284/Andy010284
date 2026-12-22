@@ -135,7 +135,7 @@ Eine Auswahl aus 21 Projekten, ein Teil davon steht unter NDA.
 
 | Projekt | Was ich baue |
 | --- | --- |
-| Taskilo | Business-Plattform mit Service-Marktplatz, CRM, E-Mail, Rechnungen und KI-Assistent auf eigenem Server (Next.js, FastAPI, Supabase, Redis, Qdrant) |
+| Taskilo | Business-Plattform mit Service-Marktplatz, CRM, E-Mail, Rechnungen und KI-Assistent auf eigenem Server, Start 2027 (Next.js, FastAPI, Supabase, Redis, Qdrant) |
 | Sunworker | Plattform zum Buchen von Gastronomie-Fachkräften, mit Website und mobilen Apps, in Entwicklung (Next.js, FastAPI, Flutter, React Native) |
 
 **Weitere Projekte für ein Ingenieurbüro für Windenergie**
