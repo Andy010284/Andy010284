@@ -1,4 +1,7 @@
-![Blaupause in vier Ebenen: Server, Datenbank, Schnittstelle und Oberfläche, beschriftet mit den Werkzeugen, mit denen Andy Staudinger arbeitet](assets/banner.webp)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.webp">
+  <img src="assets/banner.svg" width="100%" alt="Blaupause in vier Ebenen: Server, Datenbank, Schnittstelle und Oberfläche, beschriftet mit den Werkzeugen, mit denen Andy Staudinger arbeitet">
+</picture>
 
 # Andy Staudinger · Webdesigner & Full-Stack-Entwickler
 
