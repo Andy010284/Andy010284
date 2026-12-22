@@ -179,6 +179,26 @@ Andy Staudinger
 
 Die Balken sind meine eigene Einschätzung, kein Test.
 
+### Sprachen
+
+| | Name | Kategorie | Selbsteinschätzung |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/typescript.png" alt="TypeScript" height="32" width="32"> | [TypeScript](https://www.typescriptlang.org/) | Sprache | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 90%` |
+| <img src="assets/tech/javascript.png" alt="JavaScript" height="32" width="32"> | [JavaScript](https://developer.mozilla.org/de/docs/Web/JavaScript) | Sprache | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85%` |
+| <img src="assets/tech/python.png" alt="Python" height="32" width="32"> | [Python](https://www.python.org/) | Sprache | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░ 75%` |
+| <img src="assets/tech/html5.png" alt="HTML" height="32" width="32"> | [HTML](https://developer.mozilla.org/de/docs/Web/HTML) | Auszeichnung | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95%` |
+| <img src="assets/tech/css3.png" alt="CSS" height="32" width="32"> | [CSS](https://developer.mozilla.org/de/docs/Web/CSS) | Gestaltung | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95%` |
+
+| | Name | Kategorie | Im Einsatz bei |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/sql.png" alt="SQL" height="32" width="32"> | [SQL](https://www.postgresql.org/docs/current/sql.html) | Abfragesprache | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/php.png" alt="PHP" height="32" width="32"> | [PHP](https://www.php.net/) | Sprache | [mein Lebensvorteil](https://the-freelancer-marketing.de/work/mein-lebensvorteil) |
+| <img src="assets/tech/rust.png" alt="Rust" height="32" width="32"> | [Rust](https://www.rust-lang.org/) | Sprache | [Hardware](#projekte) |
+| <img src="assets/tech/dart.png" alt="Dart" height="32" width="32"> | [Dart](https://dart.dev/) | Sprache | [Sunworker](#plattformen) |
+| <img src="assets/tech/swift.png" alt="Swift" height="32" width="32"> | [Swift](https://www.swift.org/) | Sprache | Native iOS-Teile |
+| <img src="assets/tech/kotlin.png" alt="Kotlin" height="32" width="32"> | [Kotlin](https://kotlinlang.org/) | Sprache | Native Android-Teile |
+| <img src="assets/tech/shell.png" alt="Shell" height="32" width="32"> | [Shell](https://www.gnu.org/software/bash/) | Skriptsprache | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+
 ### Oberfläche
 
 | | Name | Kategorie | Selbsteinschätzung |
@@ -188,12 +208,19 @@ Die Balken sind meine eigene Einschätzung, kein Test.
 | <img src="assets/tech/tailwindcss.png" alt="Tailwind CSS" height="32" width="32"> | [Tailwind CSS](https://tailwindcss.com/) | Gestaltung | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 90%` |
 | <img src="assets/tech/wordpress.png" alt="WordPress" height="32" width="32"> | [WordPress](https://wordpress.org/) | CMS | `▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░ 60%` |
 
+| | Name | Kategorie | Im Einsatz bei |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/vite.png" alt="Vite" height="32" width="32"> | [Vite](https://vite.dev/) | Build-Werkzeug | [Thomas Wilmes](https://the-freelancer-marketing.de/work/thomas-wilmes), [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/gsap.png" alt="GSAP" height="32" width="32"> | [GSAP](https://gsap.com/) | Animation | [Eigene Website](https://the-freelancer-marketing.de) |
+| <img src="assets/tech/storybook.png" alt="Storybook" height="32" width="32"> | [Storybook](https://storybook.js.org/) | Komponenten-Bibliothek | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+
 ### Mobil & 3D
 
 | | Name | Kategorie | Im Einsatz bei |
 | :---: | --- | --- | --- |
 | <img src="assets/tech/react.png" alt="React Native" height="32" width="32"> | [React Native](https://reactnative.dev/) | Mobile Apps | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app), [myNextDays](https://the-freelancer-marketing.de/work/mynextdays-app) |
 | <img src="assets/tech/expo.png" alt="Expo" height="32" width="32"> | [Expo](https://expo.dev/) | Mobile Apps | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/flutter.png" alt="Flutter" height="32" width="32"> | [Flutter](https://flutter.dev/) | Mobile Apps | [Sunworker](#plattformen) |
 | <img src="assets/tech/threejs.png" alt="three.js" height="32" width="32"> | [three.js](https://threejs.org/) | 3D im Browser | [Thomas Wilmes](https://the-freelancer-marketing.de/work/thomas-wilmes), [Inferorum Gemmae](https://the-freelancer-marketing.de/work/inferorum-gemmae) |
 
 ### Backend
@@ -204,6 +231,10 @@ Die Balken sind meine eigene Einschätzung, kein Test.
 | <img src="assets/tech/fastapi.png" alt="FastAPI" height="32" width="32"> | [FastAPI](https://fastapi.tiangolo.com/) | API-Framework | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85%` |
 | <img src="assets/tech/nodejs.png" alt="Node.js" height="32" width="32"> | [Node.js](https://nodejs.org/) | Laufzeit | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80%` |
 | <img src="assets/tech/bun.png" alt="Bun" height="32" width="32"> | [Bun](https://bun.sh/) | Laufzeit | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80%` |
+
+| | Name | Kategorie | Im Einsatz bei |
+| :---: | --- | --- | --- |
+| <img src="assets/tech/ollama.png" alt="Ollama" height="32" width="32"> | [Ollama](https://ollama.com/) | KI-Modelle auf eigenem Server | [Taskilo](#plattformen) |
 
 ### Betrieb
 
@@ -218,6 +249,10 @@ Die Balken sind meine eigene Einschätzung, kein Test.
 | :---: | --- | --- | --- |
 | <img src="assets/tech/nginx.png" alt="nginx" height="32" width="32"> | [nginx](https://nginx.org/) | Webserver | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
 | <img src="assets/tech/hetzner.png" alt="Hetzner" height="32" width="32"> | [Hetzner](https://www.hetzner.com/) | Hosting in Deutschland | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/coolify.png" alt="Coolify" height="32" width="32"> | [Coolify](https://coolify.io/) | Deployment | [Eigene Website](https://the-freelancer-marketing.de) |
+| <img src="assets/tech/turborepo.png" alt="Turborepo" height="32" width="32"> | [Turborepo](https://turborepo.com/) | Monorepo-Verwaltung | [Taskilo](#plattformen) |
+| <img src="assets/tech/playwright.png" alt="Playwright" height="32" width="32"> | [Playwright](https://playwright.dev/) | Browser-Tests | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
+| <img src="assets/tech/vitest.png" alt="Vitest" height="32" width="32"> | [Vitest](https://vitest.dev/) | Automatische Tests | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
 
 ### Gestaltung
 
