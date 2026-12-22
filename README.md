@@ -17,7 +17,7 @@
 ### Sie arbeiten direkt mit mir, vom ersten Gespräch bis zur Wartung.
 
 <p>
-  <a href="#programmiersprachen"><img src="assets/tech/typescript.png" alt="TypeScript" height="32" width="32"> <img src="assets/tech/javascript.png" alt="JavaScript" height="32" width="32"> <img src="assets/tech/python.png" alt="Python" height="32" width="32"> <img src="assets/tech/sql.png" alt="SQL" height="32" width="32"> <img src="assets/tech/php.png" alt="PHP" height="32" width="32"> <img src="assets/tech/html5.png" alt="HTML" height="32" width="32"> <img src="assets/tech/css3.png" alt="CSS" height="32" width="32"></a>
+  <a href="#programmiersprachen"><img src="assets/tech/typescript.png" alt="TypeScript" height="32" width="32"> <img src="assets/tech/javascript.png" alt="JavaScript" height="32" width="32"> <img src="assets/tech/python.png" alt="Python" height="32" width="32"> <img src="assets/tech/sql.png" alt="SQL" height="32" width="32"> <img src="assets/tech/php.png" alt="PHP" height="32" width="32"> <img src="assets/tech/dart.png" alt="Dart" height="32" width="32"> <img src="assets/tech/swift.png" alt="Swift" height="32" width="32"> <img src="assets/tech/kotlin.png" alt="Kotlin" height="32" width="32"> <img src="assets/tech/shell.png" alt="Shell" height="32" width="32"> <img src="assets/tech/html5.png" alt="HTML" height="32" width="32"> <img src="assets/tech/css3.png" alt="CSS" height="32" width="32"></a>
 </p>
 
 ### Kurz zusammengefasst
@@ -47,7 +47,11 @@ Der Code meiner Kundenprojekte liegt in privaten Repositories. Was daraus geword
 | <img src="assets/tech/javascript.png" alt="JavaScript" height="32" width="32"> | **JavaScript** | Animationen, Interaktion, Build-Skripte | [Eigene Website](https://the-freelancer-marketing.de) |
 | <img src="assets/tech/python.png" alt="Python" height="32" width="32"> | **Python** | Schnittstellen mit FastAPI, Automatisierung | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
 | <img src="assets/tech/sql.png" alt="SQL" height="32" width="32"> | **SQL** | Datenmodelle und Abfragen in PostgreSQL | [Windhunde](https://the-freelancer-marketing.de/work/windhunde-app) |
-| <img src="assets/tech/php.png" alt="PHP" height="32" width="32"> | **PHP** | WordPress-Themes und eigene Plugins | [Seebad Lungern](https://the-freelancer-marketing.de/work/seebad-lungern) |
+| <img src="assets/tech/php.png" alt="PHP" height="32" width="32"> | **PHP** | WordPress-Themes und eigene Plugins | [mein Lebensvorteil](https://the-freelancer-marketing.de/work/mein-lebensvorteil) |
+| <img src="assets/tech/dart.png" alt="Dart" height="32" width="32"> | **Dart** | Apps für iOS und Android mit Flutter | |
+| <img src="assets/tech/swift.png" alt="Swift" height="32" width="32"> | **Swift** | Native iOS-Teile mobiler Apps | |
+| <img src="assets/tech/kotlin.png" alt="Kotlin" height="32" width="32"> | **Kotlin** | Native Android-Teile mobiler Apps | |
+| <img src="assets/tech/shell.png" alt="Shell" height="32" width="32"> | **Shell** | Skripte für Server und Deployment | |
 | <img src="assets/tech/html5.png" alt="HTML" height="32" width="32"> | **HTML** | Seitenstruktur und strukturierte Daten | [Eigene Website](https://the-freelancer-marketing.de) |
 | <img src="assets/tech/css3.png" alt="CSS" height="32" width="32"> | **CSS** | Layout, Responsive Design, Animation | [Eigene Website](https://the-freelancer-marketing.de) |
 
