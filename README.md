@@ -195,15 +195,10 @@ Eine Auswahl aus 21 Projekten, ein Teil davon steht unter NDA.
 
 ## Werdegang
 
-```text
-Andy Staudinger
-│
-├── 2019  Erste Freelance-Projekte für lokale Kunden
-├── 2020  Gründung von The Freelancer Marketing
-├── 2022  Erste internationale Kunden, Schwerpunkt Next.js und React
-├── 2024  KI-Lösungen und Automatisierung kommen dazu
-└── heute 21 umgesetzte Projekte, ein Teil davon unter NDA
-```
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/werdegang.webp">
+  <img src="assets/werdegang.svg" width="100%" alt="Werdegang von Andy Staudinger: Ausbildung zum Koch und Restaurantfachmann bei F&amp;U Thüringen. 2013 bis 2016 Studium Mediendesign (B.A.) an der IU Internationale Hochschule. 2019 erste Freelance-Projekte für lokale Kunden. 2020 Gründung von The Freelancer Marketing. 2022 erste internationale Kunden, Schwerpunkt Next.js und React. 2023 CEO der The Freelancer Marketing Ltd. 2024 KI und Automatisierung. Heute 21 umgesetzte Projekte. 2027 Start von Taskilo.">
+</picture>
 
 ---
 
